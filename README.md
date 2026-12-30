@@ -8,7 +8,7 @@ Esta ramificação (`gh-pages`) guarda só o site pronto: `index.html` (o jogo i
 
 ## Para virar ícone no celular
 
-- **Android (Chrome):** abra o endereço, toque nos três pontinhos no alto e em "Adicionar à tela inicial".
-- **iPhone (Safari):** abra o endereço, toque no botão Compartilhar e em "Adicionar à Tela de Início".
+- **Android (Chrome):** abra o endereço, toque nos três pontinhos no alto, em "Adicionar à tela inicial" e depois em "Instalar".
+- **iPhone (Safari):** abra o endereço, toque no botão Compartilhar, em "Adicionar à Tela de Início" e depois em "Adicionar".
 
 Aberto pelo ícone, o jogo ocupa a tela toda e funciona sem internet depois da primeira abertura.

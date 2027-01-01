@@ -1,6 +1,6 @@
 /* BibiVerse: guarda o jogo no aparelho para ele abrir sem internet.
    Com internet, busca primeiro a versão nova (com limite de espera); sem internet, usa a cópia guardada. */
-const CACHE = 'bibiverse-v5.0.0';
+const CACHE = 'bibiverse-v5.4.0';
 const SHELL = ['./', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 
 self.addEventListener('install', (event) => {

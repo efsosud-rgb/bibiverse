@@ -1,6 +1,6 @@
 # BibiVerse
 
-Jogo de mundo de blocos em 3D que roda direto no navegador, com um modo para crianças pequenas (Modo Bibi).
+Jogo de mundo de blocos em 3D que roda direto no navegador. No celular há dois mundos, Criativo e Sobrevivência, com comandos de toque e telas de figura, sem texto para ler.
 
 **Jogar:** https://efsosud-rgb.github.io/bibiverse/
 
